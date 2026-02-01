@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-house_price_env
-=======
->>>>>>> 6c139894942a5227977f885e4fc2d86c2d737568
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -114,7 +111,7 @@ ipython_config.py
 .pdm.toml
 
 # PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
-__pypackages__/
+_pypackages_/
 
 # Celery stuff
 celerybeat-schedule
@@ -125,8 +122,8 @@ celerybeat.pid
 
 # Environments
 .env
-.gemstone_env
-NOTE_env/
+.notes_env
+notes_env/
 .venv
 env/
 venv/
